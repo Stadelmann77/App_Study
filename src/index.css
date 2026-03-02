@@ -1,0 +1,82 @@
+/* src/index.css */
+:root {
+  font-family: 'Segoe UI', -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #E8E8F0;
+  background-color: #0B0B14;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Responsividade Básica */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 300px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  border-right: 1px solid #1E1E35;
+  background: #0D0D1A;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  max-width: 900px;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* Dispositivos Móveis e Tablets */
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-right: none;
+    border-bottom: 1px solid #1E1E35;
+    max-height: 50vh;
+  }
+  
+  .main-content {
+    padding: 20px;
+    height: auto;
+    overflow-y: visible;
+  }
+  
+  .grid-cards {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .modal-content {
+    width: 90% !important;
+    padding: 20px !important;
+  }
+}
